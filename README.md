@@ -2,13 +2,13 @@
 
 Backend Developer | Python & Django
 
-Desenvolvedor focado na construção e evolução de aplicações web, APIs e sistemas de gestão utilizados diariamente por milhares de usuários.
+Developer focused on building and maintaining web applications, APIs, and management systems used daily by thousands of users.
 
 ### Stack
 
 Python • Django • JavaScript • TypeScript • React • MySQL • PostgreSQL • Docker • Linux • Git
 
-### Contato
+### Find Me
 
 💼 LinkedIn: www.linkedin.com/in/alexandreballardin
 
