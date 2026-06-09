@@ -1,16 +1,15 @@
-## Hi there 👋
+# Alexandre Ballardin
 
-<!--
-**AleBalla08/AleBalla08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer | Python & Django
 
-Here are some ideas to get you started:
+Desenvolvedor focado na construção e evolução de aplicações web, APIs e sistemas de gestão utilizados diariamente por milhares de usuários.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+Python • Django • JavaScript • TypeScript • React • MySQL • PostgreSQL • Docker • Linux • Git
+
+### Contato
+
+💼 LinkedIn: www.linkedin.com/in/alexandreballardin
+
+📧 E-mail: ballardinalexandre57@gmail.com
